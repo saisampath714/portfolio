@@ -1,0 +1,410 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Digital Expert | Web Design · UI/UX · AI Automations</title>
+  <meta name="description" content="Premium web design, UI/UX, AI automations, and voice agents for high-growth businesses. Work with a world-class digital expert." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ── PRELOADER ── -->
+  <div id="preloader" aria-hidden="true">
+    <div class="pre-logo">NK<span class="logo-dot">.</span></div>
+    <div class="pre-bar"><div class="pre-fill" id="pre-fill"></div></div>
+    <div class="pre-pct" id="pre-pct">0%</div>
+  </div>
+
+  <!-- ── SCROLL PROGRESS ── -->
+  <div id="scroll-progress" aria-hidden="true"></div>
+
+  <!-- ── CURSOR ── -->
+  <div id="cursor" aria-hidden="true"></div>
+  <div id="cursor-dot" aria-hidden="true"></div>
+
+  <!-- ── NAV ── -->
+  <nav id="navbar">
+    <a href="#hero" class="logo" id="nav-logo">NK<span class="logo-dot">.</span></a>
+    <ul class="nav-links" id="nav-links">
+      <li><a href="#services">Services</a></li>
+      <li><a href="#portfolio">Work</a></li>
+      <li><a href="#process">Process</a></li>
+      <li><a href="#stats">About</a></li>
+      <li><a href="#contact" class="nav-cta">Let's Talk</a></li>
+    </ul>
+    <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+      <span></span><span></span><span></span>
+    </button>
+  </nav>
+
+  <!-- ── HERO ── -->
+  <section id="hero">
+    <div class="hero-bg-glow glow-purple"></div>
+    <div class="hero-bg-glow glow-cyan"></div>
+    <canvas id="particles-canvas" aria-hidden="true"></canvas>
+
+    <div class="hero-content fade-in-up">
+      <div class="hero-badge">
+        <span class="badge-dot"></span>
+        Available for New Projects
+      </div>
+      <h1 class="hero-title">
+        <span class="typewriter-line" id="tw-line"></span><br/>
+        <span class="gradient-text">Experiences</span><br/>
+        That Convert.
+      </h1>
+      <p class="hero-sub">Web Design · UI/UX · AI Automations · Voice Agents<br/>Built for brands that refuse to be ordinary.</p>
+      <div class="hero-ctas">
+        <a href="#contact" class="btn-primary" id="hero-cta-primary">Work With Me</a>
+        <a href="#portfolio" class="btn-ghost" id="hero-cta-secondary">View My Work</a>
+      </div>
+    </div>
+
+    <div class="hero-visual fade-in-right">
+      <div class="orb-ring ring-1"></div>
+      <div class="orb-ring ring-2"></div>
+      <div class="orb-ring ring-3"></div>
+      <img src="assets/hero_orb.png" alt="Futuristic digital orb" class="hero-orb" id="hero-orb-img" />
+      <div class="floating-badge badge-a">
+        <span class="fb-icon">⚡</span>
+        <div><strong>150+</strong><span>Projects</span></div>
+      </div>
+      <div class="floating-badge badge-b">
+        <span class="fb-icon">🤖</span>
+        <div><strong>AI</strong><span>Powered</span></div>
+      </div>
+    </div>
+
+    <a href="#services" class="scroll-arrow" aria-label="Scroll down">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 5v14M5 12l7 7 7-7"/></svg>
+    </a>
+  </section>
+
+  <!-- ── SERVICES ── -->
+  <section id="services">
+    <div class="section-header reveal">
+      <span class="section-tag">What I Do</span>
+      <h2>Services That<br/><span class="gradient-text">Drive Results</span></h2>
+      <p>End-to-end digital solutions — from pixel-perfect design to intelligent AI systems.</p>
+    </div>
+
+    <div class="services-grid">
+
+      <div class="service-card reveal" id="svc-web">
+        <div class="card-glow"></div>
+        <div class="svc-icon">
+          <svg viewBox="0 0 48 48" fill="none"><circle cx="24" cy="24" r="22" stroke="url(#g1)" stroke-width="2"/><path d="M8 24h32M24 2C17 10 13 17 13 24s4 14 11 22M24 2c7 8 11 15 11 22s-4 14-11 22" stroke="url(#g1)" stroke-width="1.5"/><defs><linearGradient id="g1" x1="2" y1="2" x2="46" y2="46" gradientUnits="userSpaceOnUse"><stop stop-color="#a855f7"/><stop offset="1" stop-color="#06b6d4"/></linearGradient></defs></svg>
+        </div>
+        <h3>Web Designing</h3>
+        <p>High-end, responsive, conversion-optimized websites built to captivate and convert your ideal clients.</p>
+        <ul class="svc-tags"><li>Responsive</li><li>SEO-Ready</li><li>Fast Load</li></ul>
+        <a href="#contact" class="svc-link">Get Started →</a>
+      </div>
+
+      <div class="service-card reveal" id="svc-ux">
+        <div class="card-glow"></div>
+        <div class="svc-icon">
+          <svg viewBox="0 0 48 48" fill="none"><rect x="4" y="8" width="40" height="32" rx="4" stroke="url(#g2)" stroke-width="2"/><circle cx="24" cy="24" r="6" stroke="url(#g2)" stroke-width="1.5"/><path d="M4 16h40" stroke="url(#g2)" stroke-width="1.5"/><defs><linearGradient id="g2" x1="4" y1="8" x2="44" y2="40" gradientUnits="userSpaceOnUse"><stop stop-color="#a855f7"/><stop offset="1" stop-color="#06b6d4"/></linearGradient></defs></svg>
+        </div>
+        <h3>UI/UX Design</h3>
+        <p>User-centric interfaces and seamless digital experiences that keep users engaged and coming back.</p>
+        <ul class="svc-tags"><li>Research-Led</li><li>Prototyping</li><li>Figma</li></ul>
+        <a href="#contact" class="svc-link">Get Started →</a>
+      </div>
+
+      <div class="service-card reveal" id="svc-maint">
+        <div class="card-glow"></div>
+        <div class="svc-icon">
+          <svg viewBox="0 0 48 48" fill="none"><path d="M24 4L6 14v10c0 10 8 19 18 22 10-3 18-12 18-22V14L24 4z" stroke="url(#g3)" stroke-width="2"/><path d="M17 24l5 5 9-9" stroke="url(#g3)" stroke-width="2" stroke-linecap="round"/><defs><linearGradient id="g3" x1="6" y1="4" x2="42" y2="44" gradientUnits="userSpaceOnUse"><stop stop-color="#a855f7"/><stop offset="1" stop-color="#06b6d4"/></linearGradient></defs></svg>
+        </div>
+        <h3>Website Maintenance</h3>
+        <p>Ensuring security, blazing speed, and 24/7 uptime so your digital presence never sleeps.</p>
+        <ul class="svc-tags"><li>Security</li><li>Updates</li><li>24/7</li></ul>
+        <a href="#contact" class="svc-link">Get Started →</a>
+      </div>
+
+      <div class="service-card reveal" id="svc-ai">
+        <div class="card-glow"></div>
+        <div class="svc-icon">
+          <svg viewBox="0 0 48 48" fill="none"><circle cx="24" cy="24" r="6" stroke="url(#g4)" stroke-width="2"/><path d="M24 4v6M24 38v6M4 24h6M38 24h6M9.4 9.4l4.2 4.2M34.4 34.4l4.2 4.2M9.4 38.6l4.2-4.2M34.4 13.6l4.2-4.2" stroke="url(#g4)" stroke-width="2" stroke-linecap="round"/><defs><linearGradient id="g4" x1="4" y1="4" x2="44" y2="44" gradientUnits="userSpaceOnUse"><stop stop-color="#a855f7"/><stop offset="1" stop-color="#06b6d4"/></linearGradient></defs></svg>
+        </div>
+        <h3>AI Automations</h3>
+        <p>Streamlining business workflows with cutting-edge AI — saving you time and multiplying output.</p>
+        <ul class="svc-tags"><li>n8n / Make</li><li>GPT-4</li><li>Zapier</li></ul>
+        <a href="#contact" class="svc-link">Get Started →</a>
+      </div>
+
+      <div class="service-card reveal service-card--wide" id="svc-voice">
+        <div class="card-glow"></div>
+        <div class="svc-icon">
+          <svg viewBox="0 0 48 48" fill="none"><rect x="16" y="4" width="16" height="24" rx="8" stroke="url(#g5)" stroke-width="2"/><path d="M8 22c0 8.8 7.2 16 16 16s16-7.2 16-16M24 38v6M18 44h12" stroke="url(#g5)" stroke-width="2" stroke-linecap="round"/><defs><linearGradient id="g5" x1="8" y1="4" x2="40" y2="44" gradientUnits="userSpaceOnUse"><stop stop-color="#a855f7"/><stop offset="1" stop-color="#06b6d4"/></linearGradient></defs></svg>
+        </div>
+        <div class="svc-text">
+          <h3>AI Voice Agents</h3>
+          <p>Intelligent voice AI that handles your business calls, qualifies leads, and automates customer interactions — 24/7, at scale.</p>
+          <ul class="svc-tags"><li>ElevenLabs</li><li>Vapi.ai</li><li>Lead Qual.</li><li>Multi-language</li></ul>
+          <a href="#contact" class="svc-link">Get Started →</a>
+        </div>
+        <div class="voice-wave" aria-hidden="true">
+          <span></span><span></span><span></span><span></span><span></span>
+          <span></span><span></span><span></span><span></span><span></span>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ── PORTFOLIO ── -->
+  <section id="portfolio">
+    <div class="section-header reveal">
+      <span class="section-tag">Selected Work</span>
+      <h2>Projects That<br/><span class="gradient-text">Speak Volumes</span></h2>
+      <p>A curated selection of high-impact digital work.</p>
+    </div>
+
+    <div class="portfolio-filters reveal">
+      <button class="filter-btn active" data-filter="all">All</button>
+      <button class="filter-btn" data-filter="web">Web Design</button>
+      <button class="filter-btn" data-filter="ux">UI/UX</button>
+      <button class="filter-btn" data-filter="ai">AI</button>
+    </div>
+
+    <div class="portfolio-grid">
+      <div class="portfolio-item reveal" data-category="web">
+        <div class="portfolio-img-wrap">
+          <img src="assets/portfolio_web_design.png" alt="Premium Web Design Project" loading="lazy"/>
+          <div class="portfolio-overlay">
+            <span class="p-tag">Web Design</span>
+            <h4>E-Commerce Redefined</h4>
+            <p>Conversion-optimized storefront with 3× sales uplift</p>
+            <a href="#contact" class="p-view-btn">View Case Study →</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="portfolio-item reveal" data-category="ux">
+        <div class="portfolio-img-wrap">
+          <img src="assets/portfolio_uiux.png" alt="UI/UX Design Project" loading="lazy"/>
+          <div class="portfolio-overlay">
+            <span class="p-tag">UI/UX Design</span>
+            <h4>SaaS Dashboard Overhaul</h4>
+            <p>Redesigned onboarding flow reducing churn by 40%</p>
+            <a href="#contact" class="p-view-btn">View Case Study →</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="portfolio-item reveal" data-category="ai">
+        <div class="portfolio-img-wrap">
+          <img src="assets/portfolio_ai.png" alt="AI Automation Project" loading="lazy"/>
+          <div class="portfolio-overlay">
+            <span class="p-tag">AI Automation</span>
+            <h4>End-to-End AI Workflow</h4>
+            <p>Automated lead pipeline saving 30+ hours/week</p>
+            <a href="#contact" class="p-view-btn">View Case Study →</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="portfolio-item reveal portfolio-item--tall" data-category="web">
+        <div class="portfolio-img-wrap">
+          <img src="assets/portfolio_web_design.png" alt="Agency Website Project" loading="lazy" style="object-position:center 30%"/>
+          <div class="portfolio-overlay">
+            <span class="p-tag">Web Design</span>
+            <h4>Creative Agency Website</h4>
+            <p>Award-worthy design that tripled inbound inquiries</p>
+            <a href="#contact" class="p-view-btn">View Case Study →</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── STATS ── -->
+  <section id="stats">
+    <div class="stats-bg-glow"></div>
+    <div class="stats-grid">
+      <div class="stat-item reveal">
+        <span class="stat-num" data-target="150">0</span><span class="stat-plus">+</span>
+        <span class="stat-label">Projects Delivered</span>
+      </div>
+      <div class="stat-item reveal">
+        <span class="stat-num" data-target="98">0</span><span class="stat-plus">%</span>
+        <span class="stat-label">Client Satisfaction</span>
+      </div>
+      <div class="stat-item reveal">
+        <span class="stat-num" data-target="5">0</span><span class="stat-plus">+</span>
+        <span class="stat-label">Years Experience</span>
+      </div>
+      <div class="stat-item reveal">
+        <span class="stat-num" data-target="40">0</span><span class="stat-plus">+</span>
+        <span class="stat-label">Global Clients</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── PROCESS ── -->
+  <section id="process">
+    <div class="section-header reveal">
+      <span class="section-tag">How I Work</span>
+      <h2>A Process Built for<br/><span class="gradient-text">Excellence</span></h2>
+      <p>Every project follows a battle-tested workflow that delivers on time, every time.</p>
+    </div>
+
+    <div class="process-track">
+      <div class="process-line" aria-hidden="true"></div>
+
+      <div class="process-step reveal" id="step-1">
+        <div class="step-num">01</div>
+        <div class="step-card">
+          <div class="step-icon">🔍</div>
+          <h4>Discovery</h4>
+          <p>Deep-dive into your goals, audience, and competitive landscape to craft a winning strategy.</p>
+        </div>
+      </div>
+
+      <div class="process-step reveal" id="step-2">
+        <div class="step-num">02</div>
+        <div class="step-card">
+          <div class="step-icon">🎨</div>
+          <h4>Design</h4>
+          <p>Wireframes, moodboards, and high-fidelity prototypes — with your feedback at every stage.</p>
+        </div>
+      </div>
+
+      <div class="process-step reveal" id="step-3">
+        <div class="step-num">03</div>
+        <div class="step-card">
+          <div class="step-icon">⚙️</div>
+          <h4>Build</h4>
+          <p>Pixel-perfect development with clean code, optimized performance, and cross-device testing.</p>
+        </div>
+      </div>
+
+      <div class="process-step reveal" id="step-4">
+        <div class="step-num">04</div>
+        <div class="step-card">
+          <div class="step-icon">🚀</div>
+          <h4>Launch</h4>
+          <p>Smooth deployment, SEO setup, and post-launch support to ensure everything runs flawlessly.</p>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ── TESTIMONIALS ── -->
+  <section id="testimonials">
+    <div class="section-header reveal">
+      <span class="section-tag">Client Love</span>
+      <h2>What Clients<br/><span class="gradient-text">Are Saying</span></h2>
+    </div>
+    <div class="testimonials-track">
+      <div class="testi-card reveal">
+        <div class="testi-stars">★★★★★</div>
+        <p>"Delivered a stunning website that completely transformed our brand image. Bookings doubled within 3 weeks of launch."</p>
+        <div class="testi-author"><div class="testi-avatar" style="background:linear-gradient(135deg,#a855f7,#06b6d4)">A</div><div><strong>Alex M.</strong><span>Founder, TechStart</span></div></div>
+      </div>
+      <div class="testi-card reveal">
+        <div class="testi-stars">★★★★★</div>
+        <p>"The AI voice agent built for us handles 200+ calls a day. Our sales team now focuses only on closing. Pure game-changer."</p>
+        <div class="testi-author"><div class="testi-avatar" style="background:linear-gradient(135deg,#6366f1,#a855f7)">S</div><div><strong>Sarah K.</strong><span>CEO, Nexaflow</span></div></div>
+      </div>
+      <div class="testi-card reveal">
+        <div class="testi-stars">★★★★★</div>
+        <p>"Not just a designer — a strategic partner. The UI overhaul increased our conversion rate by 62% in the first month."</p>
+        <div class="testi-author"><div class="testi-avatar" style="background:linear-gradient(135deg,#06b6d4,#6366f1)">R</div><div><strong>Ravi P.</strong><span>CMO, GrowthLab</span></div></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── CONTACT ── -->
+  <section id="contact">
+    <div class="contact-bg-glow"></div>
+    <div class="contact-inner reveal">
+      <span class="section-tag">Let's Talk</span>
+      <h2>Ready to Build<br/><span class="gradient-text">Something Great?</span></h2>
+      <p class="contact-sub">Tell me about your project and let's turn your vision into a high-performing digital reality.</p>
+
+      <form class="contact-form" id="contact-form" novalidate>
+        <div class="form-row">
+          <div class="form-group">
+            <label for="f-name">Your Name</label>
+            <input type="text" id="f-name" name="name" placeholder="John Smith" required />
+          </div>
+          <div class="form-group">
+            <label for="f-email">Email Address</label>
+            <input type="email" id="f-email" name="email" placeholder="john@company.com" required />
+          </div>
+        </div>
+        <div class="form-group">
+          <label for="f-service">Service Needed</label>
+          <select id="f-service" name="service">
+            <option value="">Select a service…</option>
+            <option>Web Designing</option>
+            <option>UI/UX Design</option>
+            <option>Website Maintenance</option>
+            <option>AI Automations</option>
+            <option>AI Voice Agents</option>
+            <option>Full Package</option>
+          </select>
+        </div>
+        <div class="form-group">
+          <label for="f-msg">Tell me about your project</label>
+          <textarea id="f-msg" name="message" rows="5" placeholder="Describe your project, goals, and timeline…" required></textarea>
+        </div>
+        <button type="submit" class="btn-primary btn-full" id="form-submit">Send Message ✦</button>
+        <div class="form-success" id="form-success" hidden>
+          <span>🚀</span> Message sent! I'll get back to you within 24 hours.
+        </div>
+      </form>
+
+      <div class="contact-links">
+        <a href="mailto:hello@example.com" class="contact-link" id="link-email">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="M2 7l10 7 10-7"/></svg>
+          hello@example.com
+        </a>
+        <a href="https://linkedin.com" target="_blank" rel="noopener" class="contact-link" id="link-linkedin">
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6zM2 9h4v12H2z"/><circle cx="4" cy="4" r="2"/></svg>
+          LinkedIn
+        </a>
+        <a href="https://twitter.com" target="_blank" rel="noopener" class="contact-link" id="link-twitter">
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M22 4s-.7 2.1-2 3.4c1.6 10-9.4 17.3-18 11.6 2.2.1 4.4-.6 6-2C3 15.5.5 9.6 3 5c2.2 2.7 5.5 4.4 9 4.5-.9-4.2 4-6.6 7-3.8 1.1 0 3-1.2 3-1.2z"/></svg>
+          Twitter / X
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── FOOTER ── -->
+  <footer id="footer">
+    <div class="footer-inner">
+      <div class="footer-brand">
+        <span class="logo">NK<span class="logo-dot">.</span></span>
+        <p>Building digital experiences<br/>that make a lasting impact.</p>
+      </div>
+      <div class="footer-links">
+        <a href="#services">Services</a>
+        <a href="#portfolio">Work</a>
+        <a href="#process">Process</a>
+        <a href="#contact">Contact</a>
+      </div>
+      <div class="footer-socials">
+        <a href="https://linkedin.com" target="_blank" rel="noopener" aria-label="LinkedIn" class="social-icon" id="social-linkedin">in</a>
+        <a href="https://twitter.com" target="_blank" rel="noopener" aria-label="Twitter" class="social-icon" id="social-twitter">𝕏</a>
+        <a href="https://instagram.com" target="_blank" rel="noopener" aria-label="Instagram" class="social-icon" id="social-instagram">ig</a>
+        <a href="https://dribbble.com" target="_blank" rel="noopener" aria-label="Dribbble" class="social-icon" id="social-dribbble">db</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2026 NK. Crafted with ❤️ &amp; ⚡ by a digital expert.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
